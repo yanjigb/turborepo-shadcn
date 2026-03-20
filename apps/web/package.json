@@ -32,7 +32,7 @@
     "@trpc/tanstack-react-query": "11.0.0-rc.824",
     "jiti": "^2.4.2",
     "lucide-react": "^0.460.0",
-    "next": "15.2.1",
+    "next": "15.5.14",
     "postcss": "^8.5.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
